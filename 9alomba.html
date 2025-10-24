@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic meta tags for character encoding and responsive viewport -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Portfolio of Lou — aspiring software developer. Projects, resume and contact." />
+    <title>Lou — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+
+    
+   
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <a class="brand" href="#home" aria-label="Lou portfolio">
+                <h1>Lou — Portfolio</h1>
+            </a>
+
+            <nav aria-label="Primary">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home" class="hero" aria-labelledby="home-heading">
+                <div class="intro" style="margin:0 auto; text-align:center; max-width:720px;">
+                    <h2 id="home-heading">Hi — I'm Lou</h2>
+                    <p>I am an aspiring software developer learning web and software development at Gomycode. I build simple, clean projects while improving my skills every day.</p>
+                    <p><strong>Focus:</strong> HTML, CSS, JavaScript fundamentals, responsive design.</p>
+                    <a class="cta" href="#work">View Work</a>
+                </div>
+                </div>
+
+                
+                </div>
+            </section>
+
+            <section id="about" aria-labelledby="about-heading">
+                <h3 id="about-heading">About Me</h3>
+                <div class="about">
+                    <div class="photo" aria-hidden="false">
+                        <img src="pic/per.jpg" alt="Lou — profile picture">
+                    </div>
+                    <div>
+                        <p><strong>Hello — I'm Lou.</strong> I'm a student at Gomycode and a beginner software developer with hands-on learning experience. I'm focused on front-end development and creating accessible interfaces.</p>
+                        <p>Outside coding I enjoy hiking, working out and playing video games.</p>
+                        <div>
+                            <p><strong>This is one of my favorite songs</strong></p>
+                            <video width="300" height="200" controls>
+                                <source src="video/Billie Eilish - WILDFLOWER (Official Lyric Video).mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <p>Based in drgana</p>
+                        <strong> <p>Open to opportunities</p></strong>
+                        
+
+                        <h4 style="margin:12px 0 8px 0">Skills</h4>
+                        <div class="skills" aria-label="Skills list">
+                            <span class="skill">HTML</span>
+                            <span class="skill">CSS</span>
+                            <span class="skill">Responsive Design</span>
+                            <span class="skill">Basic JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="work" aria-labelledby="work-heading">
+                <h3 id="work-heading">Selected Work</h3>
+                <div class="grid" role="list">
+                    <article class="card" role="listitem">
+                        <img src="pic/carre.jpg" alt="Car rental project screenshot">
+                        <h4 style="margin:10px 0 6px 0">Car Rental (Demo)</h4>
+                        <p style="margin:0;color:rgba(255,255,255,0.8)">Simple car rental listing — daily and family options. Built as a practice project.</p>
+                    </article>
+
+                    <!-- Add more project cards here -->
+                </div>
+            </section>
+
+            <section id="resume" aria-labelledby="resume-heading">
+                <h3 id="resume-heading">Resume</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <strong>Gomycode</strong> — Software Development student
+                        <div style="font-size:.9rem;color:rgba(255,255,255,0.7)">Learning web development, projects and hands-on exercises.</div>
+                    </div>
+
+                    <!-- Add more timeline items: internships, education, dates -->
+                </div>
+            </section>
+
+            <section id="contact" aria-labelledby="contact-heading">
+                <h3 id="contact-heading">Contact</h3>
+
+                <form action="#" method="post" novalidate>
+                    <div>
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" required placeholder="Your name">
+                    </div>
+
+                    <div>
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required placeholder="you@example.com">
+                    </div>
+
+                    <div class="full">
+                        <label for="subject">Subject</label>
+                        <input id="subject" name="subject" type="text" placeholder="Message subject">
+                    </div>
+
+                    <div class="full">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Write a short message" 
+                            style="
+                                overflow-y: scroll;
+                                background: rgba(0, 0, 0, 0.25);
+                                backdrop-filter: blur(10px);
+                                border: 1px solid rgba(255, 255, 255, 0.1);
+                                scrollbar-color: rgba(255, 255, 255, 0.3) rgba(0, 0, 0, 0.2);
+                                scrollbar-width: thin;
+                                ">
+                        </textarea>
+                    </div>
+
+                    <div class="full" style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+                        <div style="font-size:.95rem;color:rgba(255,255,255,0.8)">
+                            <div><strong>Email:</strong> nedjari088@gmail.com</div>
+                            <div><strong>Phone:</strong> 0791341641</div>
+                        </div>
+                        <button type="submit">Send Message</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+                <div>&copy; <span id="year">2023</span> Lou — All rights reserved</div>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
